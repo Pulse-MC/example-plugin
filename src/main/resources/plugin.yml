@@ -1,0 +1,7 @@
+name: PulsePlugin
+version: '1.0-SNAPSHOT'
+main: org.justc2t.pulsePlugin.PulsePlugin
+api-version: '1.21'
+commands:
+  block:
+  entity:
